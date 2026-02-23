@@ -1,0 +1,1 @@
+savedcmd_/home/francis/dev/kernelproject/secretdriver.mod := printf '%s\n'   secretdriver.o | awk '!x[$$0]++ { print("/home/francis/dev/kernelproject/"$$0) }' > /home/francis/dev/kernelproject/secretdriver.mod
